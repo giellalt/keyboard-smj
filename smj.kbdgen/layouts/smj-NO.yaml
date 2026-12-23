@@ -13,6 +13,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-smj?platform=mobile
     spellerPath: smj.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-smj
+    proofingTag: smj
   primary:
     layers:
       default: |
@@ -37,6 +40,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-smj?platform=mobile
     spellerPath: smj.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-smj
+    proofingTag: smj
   primary:
     layers:
       default: |
